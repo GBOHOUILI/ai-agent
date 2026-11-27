@@ -1,13 +1,16 @@
 {
   "name": "zero-to-one-ai",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Zero-to-One AI — Agent CLI multi-provider par Eldo-Moréo GBOHOUILI",
   "main": "agent.js",
   "type": "module",
   "scripts": {
     "start": "node agent.js",
     "setup": "node setup/wizard.js",
-    "dev": "node --watch agent.js"
+    "dev": "node --watch agent.js",
+    "test": "node --test \"test/**/*.test.js\"",
+    "check": "node scripts/check.js",
+    "prepublishOnly": "npm run check && npm test"
   },
   "bin": {
     "ai": "./agent.js",
